@@ -1,0 +1,7 @@
+1. Crie uma planilha em sheets.google.com.
+2. Abra Extensões > Apps Script. Cole Code.gs no arquivo de código.
+3. Crie um arquivo HTML chamado Index e cole o conteúdo de Index.html.
+4. Execute configurar e autorize o acesso à planilha.
+5. Implantar > Nova implantação > Aplicativo da Web. Executar como você; acesso: Qualquer pessoa (se permitido pela conta).
+6. Abra a URL /exec em janela anônima, envie uma resposta de teste e confira a aba Confirmações. Exclua o teste e compartilhe a URL.
+Não compartilhe a planilha publicamente. Cada envio cria uma linha; não há autenticação nem bloqueio de duplicatas. O site não foi publicado nem testado na sua conta.
